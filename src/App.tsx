@@ -1,5 +1,5 @@
 import './App.css'
-import '@tailwindcss/vite'
+// import '@tailwindcss/vite'
 
 function App() {
 
